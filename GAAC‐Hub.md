@@ -1,0 +1,12 @@
+# GAAC-Hub
+
+Welcome to the GAAC-Hub Wiki! This real-time collaboration web application tool is open source, and we are thrilled to have you join us. Whether you are a designer, front-end developer, or back-end developer, this wiki will provide the information you need to contribute effectively.
+
+## Table of Contents
+- [Introduction](https://github.com/your-repo/GAAC-Hub/wiki/Introduction)
+- [Getting Started](https://github.com/your-repo/GAAC-Hub/wiki/Getting-Started)
+- [Designers' Guide](https://github.com/your-repo/GAAC-Hub/wiki/Designers-Guide)
+- [Front-End Developers' Guide](https://github.com/your-repo/GAAC-Hub/wiki/Front-End-Developers-Guide)
+- [Back-End Developers' Guide](https://github.com/your-repo/GAAC-Hub/wiki/Back-End-Developers-Guide)
+- [Contribution Guidelines](https://github.com/your-repo/GAAC-Hub/wiki/Contribution-Guidelines)
+- [Project Roadmap](https://github.com/your-repo/GAAC-Hub/wiki/Project-Roadmap)
