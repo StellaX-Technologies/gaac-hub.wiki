@@ -1,16 +1,12 @@
-# Introduction
+# GAAC-Hub
 
-GAAC-Hub is an open-source real-time collaboration web application tool designed to facilitate seamless teamwork. Our aim is to provide an intuitive platform where users can work together efficiently in real-time.
+Welcome to the GAAC-Hub Wiki! This real-time collaboration web application tool is open source, and we are thrilled to have you join us. Whether you are a designer, front-end developer, or back-end developer, this wiki will provide the information you need to contribute effectively.
 
-## Features
-- Real-time collaboration
-- User-friendly interfaces
-- Scalable architecture
-
-## Tech Stack
-- Front-end: [List technologies]
-- Back-end: [List technologies]
-- Database: [List technologies]
-
-## Contact
-For any questions or further information, please contact (VVS Basanth) vvs.pedapati@hotmail.com.
+## Table of Contents
+- [Introduction](https://github.com/your-repo/GAAC-Hub/wiki/Introduction)
+- [Getting Started](https://github.com/your-repo/GAAC-Hub/wiki/Getting-Started)
+- [Designers' Guide](https://github.com/your-repo/GAAC-Hub/wiki/Designers-Guide)
+- [Front-End Developers' Guide](https://github.com/your-repo/GAAC-Hub/wiki/Front-End-Developers-Guide)
+- [Back-End Developers' Guide](https://github.com/your-repo/GAAC-Hub/wiki/Back-End-Developers-Guide)
+- [Contribution Guidelines](https://github.com/your-repo/GAAC-Hub/wiki/Contribution-Guidelines)
+- [Project Roadmap](https://github.com/your-repo/GAAC-Hub/wiki/Project-Roadmap)
